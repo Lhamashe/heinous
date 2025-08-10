@@ -1,0 +1,19 @@
+#7DaysOfCode (2/7)
+
+alert ("Alô [nome], você tem [idade] anos está preparado para continuar com está educação [linguagem]!");
+
+let nome = prompt ("Como você se chama?");
+let idade = prompt ("Quantos anos você tem?");
+let linguagem = prompt ("Você come carne?");
+
+console.log ('Olá [nome], você tem [idade] anos e me diga se você come carne [linguagem]!');
+
+let resposta = prompt ('Vamos lá! Você come carne ${linguagem} ? Responda com número 1 caso a resposta seja NÃO ou digite o número 0 para resposta SIM");
+
+if (resposta == "0") {
+console.log ("Você é hediondo! Comer bichos mortos contribui para atitudes insanas e em um desprogresso humano.");
+} else if (resposta == "1") {
+console.log ("Isso é importante! Temos muito trabalho nesta educação repleta de costumes, hábitos e tradições malignas");
+} else {
+console.log ("Opção não correspondida. Tente responder com número 1 para SIM ou número 2 para NÃO.");
+}
